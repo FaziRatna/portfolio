@@ -139,7 +139,7 @@ const VIEW={home,about,experience,work:workPage,contact};
 const TAB=id=>VIEW[id]?id:'work';
 let still=false,io,vio,cur='';
 const show=(id,first)=>{cur=id;if(!first||id!='home')app.innerHTML=(VIEW[id]||(()=>project(id)))();else app.innerHTML=home();
-  document.title=(id=='home'?'':(PAGES[id]?PAGES[id].t:{about:'About',experience:'Experience',work:'Work',contact:'Contact'}[id])+' – ')+'Fazi Ratna Dilla portfolio';
+  document.title=(id=='home'?'':(PAGES[id]?PAGES[id].t:{about:'About',experience:'Experience',work:'Work',contact:'Contact'}[id])+' – ')+'Fazi Ratna Dilla | Portfolio';
   $$('nav a').forEach(a=>{const on=a.dataset.n==TAB(id);a.classList.toggle('on',on);on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')});
   if(!first){scrollTo(0,0);app.focus({preventScroll:true})}
   drawLogos();watch();onScroll()};
